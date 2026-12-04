@@ -66,6 +66,8 @@ function applyCentralData() {
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "Desenvolvido por " + developer.name;
+    credit.append(link);
+    credit.hidden = false;
    
   }
 }
