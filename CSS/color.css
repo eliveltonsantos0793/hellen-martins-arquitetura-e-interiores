@@ -7,10 +7,29 @@
   --color-white: #FFFFFF;
   --color-muted: #77716A;
   --color-line: rgba(23, 23, 23, .16);
+  --color-header-surface: rgba(248, 246, 242, .96);
+  --color-header-shadow: rgba(0, 0, 0, .06);
+  --color-menu-backdrop: rgba(15, 15, 15, .42);
+  --color-dialog-shadow: rgba(0, 0, 0, .28);
   --font-display: Georgia, "Times New Roman", serif;
   --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --content-width: 1320px;
   --page-gutter: clamp(1.25rem, 5.5vw, 6rem);
   --header-height: 88px;
   --ease-editorial: cubic-bezier(.2, .7, .2, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-ink: #EEEAE3;
+  --color-champagne: #C8AA80;
+  --color-sand: #282623;
+  --color-paper: #191817;
+  --color-white: #FFFFFF;
+  --color-muted: #B7AFA4;
+  --color-line: rgba(238, 234, 227, .18);
+  --color-header-surface: rgba(25, 24, 23, .96);
+  --color-header-shadow: rgba(0, 0, 0, .28);
+  --color-menu-backdrop: rgba(0, 0, 0, .62);
+  --color-dialog-shadow: rgba(0, 0, 0, .58);
 }
