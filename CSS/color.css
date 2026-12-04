@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+  --color-ink: #171717;
+  --color-champagne: #B69A72;
+  --color-sand: #E8E1D5;
+  --color-paper: #F8F6F2;
+  --color-white: #FFFFFF;
+  --color-muted: #77716A;
+  --color-line: rgba(23, 23, 23, .16);
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --content-width: 1320px;
+  --page-gutter: clamp(1.25rem, 5.5vw, 6rem);
+  --header-height: 88px;
+  --ease-editorial: cubic-bezier(.2, .7, .2, 1);
+}
