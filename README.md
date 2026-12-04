@@ -27,6 +27,8 @@ Os dados não confirmados permanecem como `null` ou com estado `pending` em `JS/
 
 ## Imagens
 
+A marca exibida nesta etapa usa um monograma tipográfico temporário em texto; ele não substitui nem pretende reproduzir o arquivo oficial do logotipo, que deverá ser inserido quando os arquivos finais forem disponibilizados. As pastas de imagens locais foram preparadas para receber os materiais autorizados.
+
 As fotografias atualmente referenciadas em `JS/data.js` e no Hero são imagens ilustrativas hospedadas no Unsplash. A galeria identifica expressamente essas imagens como referências visuais, não como projetos executados por Hellen Martins. Antes da publicação, validar direitos e adequação de uso, preferir arquivos autorizados e otimizados no próprio projeto e substituir as referências por fotografias reais quando disponíveis.
 
 ## Decisões técnicas e privacidade
