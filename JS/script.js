@@ -81,6 +81,7 @@ function initDialog() {
 }
 
 function init() {
+  document.documentElement.classList.add("js-enabled");
   applyCentralData();
   initNavigation();
   initResponsiveBehaviors();
