@@ -42,6 +42,13 @@ function applyCentralData() {
     if (siteData.contact.phone) entries.push({ label: "Telefone", href: "tel:" + siteData.contact.phone.replace(/[^+\d]/g, "") });
     if (siteData.contact.email) entries.push({ label: "E-mail", href: "mailto:" + siteData.contact.email });
     entries.forEach(entry => {
+      if (siteData.contact.isExample) {
+        const sample = document.createElement("span");
+        sample.className = "contact-example";
+        sample.textContent = entry.label + " (exemplo): " + (entry.label === "WhatsApp" ? siteData.contact.whatsapp : entry.label === "Telefone" ? siteData.contact.phone : siteData.contact.email);
+        channels.append(sample);
+        return;
+      }
       const link = document.createElement("a");
       link.className = "text-link";
       link.href = entry.href;
@@ -57,6 +64,9 @@ function applyCentralData() {
       if (pending) pending.hidden = true;
     }
   }
+
+  const cnpj = document.querySelector("#client-cnpj");
+  if (cnpj && siteData.identity.cnpj) { cnpj.textContent = "CNPJ (exemplo): " + siteData.identity.cnpj; cnpj.hidden = false; }
 
   const developer = siteData.developer;
   const credit = document.querySelector("#developer-credit");
