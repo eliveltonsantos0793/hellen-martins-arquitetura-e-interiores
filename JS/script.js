@@ -1,5 +1,6 @@
 import { siteData } from "./data.js";
 import { initNavigation } from "./navigation.js";
+import { initTheme } from "./theme.js";
 import { initResponsiveBehaviors } from "./responsive.js";
 import { renderGallery } from "./gallery.js";
 import { renderServices } from "./services.js";
@@ -83,6 +84,7 @@ function initDialog() {
 function init() {
   document.documentElement.classList.add("js-enabled");
   applyCentralData();
+  initTheme();
   initNavigation();
   initResponsiveBehaviors();
   renderGallery(siteData.visualReferences, siteData.projects);
