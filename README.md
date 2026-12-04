@@ -15,7 +15,8 @@ Website institucional One Page em planejamento e implementação, conforme o Doc
 - `CSS/`: identidade, estilos globais, componentes, seções, responsividade e transições.
 - `JS/data.js`: fonte central de identidade, SEO, contatos, localização, desenvolvedora, serviços, projetos e referências visuais.
 - `JS/script.js`: ponto de entrada e coordenação dos módulos.
-- `JS/navigation.js`: menu, cabeçalho, âncoras e seção ativa.
+- `JS/navigation.js`: menu, cabeçalho, âncoras, seção ativa e acessibilidade do menu mobile.
+- `JS/theme.js`: alternância persistente entre os temas claro e escuro.
 - `JS/responsive.js`: entradas progressivas e pequenos comportamentos adaptativos.
 - `JS/gallery.js`: galeria e apresentação detalhada.
 - `JS/services.js`: renderização e apresentação detalhada de serviços.
@@ -39,6 +40,8 @@ As fotografias atualmente referenciadas em `JS/data.js` e no Hero são imagens i
 - Os canais oficiais só serão exibidos após confirmação.
 - Links externos usam `rel="noopener noreferrer"` quando abertos em nova aba.
 - As animações respeitam `prefers-reduced-motion`.
+- O tema claro é o padrão inicial; a escolha manual entre claro e escuro é salva em `localStorage` (`hm-theme`).
+- O menu mobile fecha ao selecionar um link, clicar fora da navegação ou pressionar `Escape`; o fundo fica inerte enquanto o menu está aberto e o foco é mantido dentro do cabeçalho.
 - O conteúdo institucional principal existe no HTML; JavaScript aprimora galerias e serviços sem criar dependência para a leitura essencial.
 
 ## Execução local
