@@ -61,7 +61,7 @@ export function initNavigation() {
     history.replaceState(null, "", link.getAttribute("href"));
   }));
 
-  document.addEventListener("pointerdown", event => {
+  document.addEventListener("click", event => {
     if (!isOpen()) return;
     const clickedInsideMenu = nav.contains(event.target);
     const clickedMenuControl = toggle.contains(event.target) || themeToggle?.contains(event.target);
