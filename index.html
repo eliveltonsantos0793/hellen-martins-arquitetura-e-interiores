@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171717">
   <meta name="description" content="Hellen Martins — Arquitetura e Interiores.">
+  <script>
+    try {
+      if (localStorage.getItem("hm-theme") === "dark") {
+        document.documentElement.dataset.theme = "dark";
+        document.documentElement.style.colorScheme = "dark";
+      }
+    } catch (_) {}
+  </script>
   <title>Hellen Martins — Arquitetura e Interiores</title>
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://images.unsplash.com">
@@ -24,6 +32,7 @@
       <span class="brand__monogram" data-brand-monogram aria-hidden="true">hm</span>
       <span class="brand__name"><strong data-brand-name>Hellen Martins</strong><small data-professional-label>Arquitetura e Interiores</small></span>
     </a>
+    <button class="menu-backdrop" type="button" aria-label="Fechar menu" hidden></button>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menu">
       <span></span><span></span>
     </button>
@@ -36,6 +45,10 @@
         <li><a href="#contato">Contato</a></li>
       </ul>
     </nav>
+    <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" title="Ativar tema escuro">
+      <svg class="theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+      <svg class="theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"></path></svg>
+    </button>
   </header>
 
   <main id="conteudo">
