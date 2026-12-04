@@ -78,7 +78,7 @@ export function initNavigation() {
 
     if (event.key !== "Tab" || !isMobileMenu()) return;
     const focusable = [...header.querySelectorAll('a[href], button:not([disabled])')]
-      .filter(element => !element.hidden && element.getClientRects().length > 0);
+      .filter(element => !element.hidden && element.tabIndex >= 0 && element.getClientRects().length > 0);
     if (!focusable.length) return;
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
