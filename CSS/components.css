@@ -11,7 +11,8 @@
 .site-header:not(.is-scrolled):not(.menu-is-open) .site-nav a { color: rgba(255,255,255,.98); text-shadow: 0 1px 9px rgba(0,0,0,.82); }
 .site-header:not(.is-scrolled):not(.menu-is-open) .site-nav a:hover,
 .site-header:not(.is-scrolled):not(.menu-is-open) .site-nav a[aria-current="location"] { color: #D8BD96; }
-.theme-toggle { position: relative; z-index: 3; display: inline-grid; flex: 0 0 auto; width: 42px; height: 42px; place-items: center; padding: 0; border: 1px solid currentColor; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.theme-toggle { position: relative; z-index: 3; display: none; flex: 0 0 auto; width: 42px; height: 42px; place-items: center; padding: 0; border: 1px solid currentColor; border-radius: 50%; background: transparent; color: inherit; cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.js-enabled .theme-toggle { display: inline-grid; }
 .theme-toggle:hover { background: rgba(182,154,114,.14); }
 .theme-toggle svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .theme-toggle__sun { display: none; }
