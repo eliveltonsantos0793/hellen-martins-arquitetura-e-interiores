@@ -20,6 +20,7 @@ export function initTheme() {
     document.documentElement.style.colorScheme = isDark ? "dark" : "light";
     button.setAttribute("aria-label", isDark ? "Ativar tema claro" : "Ativar tema escuro");
     button.setAttribute("title", isDark ? "Ativar tema claro" : "Ativar tema escuro");
+    button.setAttribute("aria-pressed", String(isDark));
     if (metaThemeColor) metaThemeColor.content = isDark ? "#191817" : "#F8F6F2";
   };
 
