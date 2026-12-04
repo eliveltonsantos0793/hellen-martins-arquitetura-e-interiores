@@ -2,6 +2,7 @@
   color-scheme: light;
   --color-ink: #171717;
   --color-champagne: #B69A72;
+  --color-champagne-text: #80613C;
   --color-sand: #E8E1D5;
   --color-paper: #F8F6F2;
   --color-white: #FFFFFF;
@@ -23,6 +24,7 @@
   color-scheme: dark;
   --color-ink: #EEEAE3;
   --color-champagne: #C8AA80;
+  --color-champagne-text: #C8AA80;
   --color-sand: #282623;
   --color-paper: #191817;
   --color-white: #FFFFFF;
