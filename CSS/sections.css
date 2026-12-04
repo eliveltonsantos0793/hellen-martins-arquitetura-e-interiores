@@ -60,3 +60,5 @@
 
 .contact__channels { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
 .contact__channels .text-link { min-width: 120px; }
+
+.hero__index { max-width: 260px; text-align: right; }
