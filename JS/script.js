@@ -60,16 +60,13 @@ function applyCentralData() {
 
   const developer = siteData.developer;
   const credit = document.querySelector("#developer-credit");
-  if (credit && developer.name && developer.cnpj && developer.website) {
+  if (credit && developer.name && developer.website) {
     const link = document.createElement("a");
     link.href = developer.website;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "Desenvolvido por " + developer.name;
-    const registration = document.createElement("span");
-    registration.textContent = " · CNPJ " + developer.cnpj;
-    credit.replaceChildren(link, registration);
-    credit.hidden = false;
+   
   }
 }
 
