@@ -50,7 +50,7 @@
 .brand--footer .brand__name small { color: rgba(248,246,242,.65); }
 .site-footer__legal { margin: 0; color: rgba(248,246,242,.55); font-size: .68rem; }
 .site-footer__developer { color: rgba(248,246,242,.7); font-size: .68rem; }
-.detail-dialog { width: min(760px, calc(100% - 2rem)); max-height: min(86vh, 900px); padding: 0; border: 0; background: var(--color-paper); color: var(--color-ink); box-shadow: 0 24px 90px rgba(0,0,0,.28); }
+.detail-dialog { width: min(760px, calc(100% - 2rem)); max-height: min(86vh, 900px); padding: 0; border: 0; background: var(--color-paper); color: var(--color-ink); box-shadow: 0 24px 90px var(--color-dialog-shadow); }
 .detail-dialog::backdrop { background: rgba(15,15,15,.72); backdrop-filter: blur(5px); }
 .detail-dialog__content { padding: clamp(2rem, 6vw, 4rem); }
 .detail-dialog__content h2 { margin-bottom: 1.5rem; font-size: clamp(2.5rem, 5vw, 4.5rem); }
