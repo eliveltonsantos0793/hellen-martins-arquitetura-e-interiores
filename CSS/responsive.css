@@ -38,12 +38,13 @@
     display: block;
     position: relative;
     z-index: 3;
-    order: 5;
+    order: 4;
   }
 
   .js-enabled .theme-toggle {
-    order: 4;
-    margin-left: 14.8rem;
+    order: 3;
+    margin-left: 0;
+    flex: 0 0 34px;
   }
 
   .js-enabled .menu-backdrop:not([hidden]) {
@@ -147,7 +148,7 @@
   .theme-toggle {
     width: 30px;
     height: 30px;
-    margin-left: -.2rem;
+    margin-left: 0;
   }
 
   .theme-toggle svg {
@@ -173,6 +174,7 @@
 
   .hero {
     min-height: 780px;
+    min-height: 100vh;
     min-height: 100svh;
     align-items: end;
     padding-bottom: 9rem;

@@ -3,12 +3,12 @@ export function renderServices(services) {
   const dialog = document.querySelector("#detail-dialog");
   const content = document.querySelector("#dialog-content");
   if (!container) return;
-  const approved = services.filter(service => service.status === "approved");
+  const approved = services.filter(service => service.status === "approved" || service.status === "example");
   if (!approved.length) {
     container.innerHTML = '<p class="empty-state">As áreas de atuação estão em fase de confirmação. Nenhum serviço será divulgado antes da validação.</p>';
     return;
   }
-  container.innerHTML = approved.map((service, index) =>
+  container.innerHTML = (approved.some(service => service.status === "example") ? '<p class="service-example-label">Sugestões demonstrativas — confirmar serviços com a empresa cliente</p>' : "") + approved.map((service, index) =>
     '<article class="service-item"><span class="service-item__number">0' + (index + 1) + '</span><h3>' + escapeHTML(service.title) + '</h3><p>' + escapeHTML(service.summary || "") + '</p><button type="button" data-service-item="' + index + '" aria-label="Mais informações sobre ' + escapeHTML(service.title) + '">↗</button></article>'
   ).join("");
 

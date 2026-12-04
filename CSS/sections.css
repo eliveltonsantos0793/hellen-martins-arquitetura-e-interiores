@@ -74,3 +74,5 @@
 :root[data-theme="dark"] .site-footer__developer,
 :root[data-theme="dark"] .brand--footer .brand__name small { color: rgba(248,246,242,.66); }
 :root[data-theme="dark"] .service-item { border-top-color: var(--color-line); }
+
+.content-example-note,.service-example-label{display:inline-block;margin:1rem 0 0;color:var(--color-muted);font-size:.68rem;letter-spacing:.04em}.hero .content-example-note{color:rgba(255,255,255,.72)}.service-example-label{grid-column:1/-1;margin:0 0 1rem}.contact-example{display:inline-flex;padding:.55rem 0;color:var(--color-muted);font-size:.82rem}

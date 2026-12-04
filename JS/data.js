@@ -4,15 +4,17 @@ export const siteData = {
   identity: {
     officialName: "Hellen Martins",
     professionalLabel: "Arquitetura e Interiores",
-    cnpj: null,
+    cnpj: "00.000.000/0000-00",
+    cnpjIsExample: true,
   },
   seo: {
     description: "Apresentação institucional, informações sobre atuação e canais de contato."
   },
   contact: {
-    email: null,
-    phone: null,
-    whatsapp: null,
+    email: "exemplo@gmail.com",
+    phone: "99999-9999",
+    whatsapp: "99999-9999",
+    isExample: true,
     whatsappMessage: null
   },
   location: {
@@ -25,7 +27,7 @@ export const siteData = {
     website: "https://www.eliveltonsantos.com.br"
   },
   services: [
-    { id: "arquitetura", title: "Arquitetura", description: "", status: "pending" },
+    { id: "arquitetura", title: "Arquitetura", description: "", status: "example" },
     { id: "interiores", title: "Design de interiores", description: "", status: "pending" },
     { id: "paisagismo", title: "Paisagismo", description: "", status: "pending" },
     { id: "consultoria", title: "Consultoria em arquitetura e interiores", description: "", status: "pending" },

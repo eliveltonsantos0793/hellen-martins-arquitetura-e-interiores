@@ -12,12 +12,14 @@ export function initResponsiveBehaviors() {
     document.querySelectorAll("[data-reveal]").forEach(element => observer.observe(element));
   }
 
-  motionPreference.addEventListener?.("change", event => {
+  const onMotionChange = event => {
     if (event.matches) {
       document.documentElement.classList.remove("js-motion");
       document.querySelectorAll("[data-reveal]").forEach(element => element.classList.add("is-visible"));
     }
-  });
+  };
+  if (typeof motionPreference.addEventListener === "function") motionPreference.addEventListener("change", onMotionChange);
+  else if (typeof motionPreference.addListener === "function") motionPreference.addListener(onMotionChange);
 
   const year = document.querySelector("[data-current-year]");
   if (year) year.textContent = String(new Date().getFullYear());

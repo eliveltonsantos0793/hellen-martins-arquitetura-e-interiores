@@ -24,7 +24,7 @@ Website institucional One Page em planejamento e implementação, conforme o Doc
 
 ## Dados pendentes
 
-Os dados não confirmados permanecem como `null` ou com estado `pending` em `JS/data.js`. Não preencher dados de contato, endereço, município, dados profissionais, serviços efetivamente oferecidos ou identificação da desenvolvedora sem confirmação oficial.
+Os textos e dados de exemplo em `JS/data.js` são placeholders fictícios para orientar a cliente. Telefone, WhatsApp, e-mail e CNPJ demonstrativos não são dados reais e devem ser substituídos e validados antes da publicação. Não preencher dados de contato, endereço, município, dados profissionais, serviços efetivamente oferecidos ou identificação da desenvolvedora sem confirmação oficial.
 
 ## Imagens
 
