@@ -6,7 +6,7 @@
   .site-nav ul { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
   .site-nav a { padding: .35rem 0; font-size: .62rem; }
   .js-enabled .menu-toggle { display: block; position: relative; z-index: 3; }
-  .js-enabled .menu-backdrop:not([hidden]) { display: block; position: fixed; z-index: 1; inset: var(--header-height) 0 0; width: 100%; height: calc(100vh - var(--header-height)); height: calc(100dvh - var(--header-height)); padding: 0; border: 0; background: var(--color-menu-backdrop); cursor: default; }
+  .js-enabled .menu-backdrop:not([hidden]) { display: block; position: fixed; z-index: 1; inset: var(--header-height) 0 0; padding: 0; border: 0; background: var(--color-menu-backdrop); cursor: default; }
   .js-enabled .site-nav { z-index: 2; }
   .theme-toggle { z-index: 3; }
   .js-enabled .site-nav { position: fixed; inset: var(--header-height) 0 0; display: grid; align-content: start; padding: 3rem var(--page-gutter); background: var(--color-paper); color: var(--color-ink); opacity: 0; visibility: hidden; transform: translateY(-10px); transition: opacity .25s ease, transform .25s ease, visibility .25s; }
@@ -21,6 +21,9 @@
 }
 @media (max-width: 640px) {
   :root { --page-gutter: 1.25rem; }
+  .site-header { gap: .65rem; }
+  .menu-toggle { width: 42px; height: 42px; padding: 10px; }
+  .theme-toggle { width: 38px; height: 38px; }
   .brand__monogram { font-size: 2rem; }
   .brand__name strong { font-size: .92rem; }
   .brand__name small { font-size: .5rem; }
