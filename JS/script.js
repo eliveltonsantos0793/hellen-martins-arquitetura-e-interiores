@@ -12,7 +12,7 @@ function applyCentralData() {
   const description = document.querySelector('meta[name="description"]');
   if (description && siteData.seo.description) description.content = siteData.seo.description;
 
-  const words = identity.officialName.trim().split(/\\s+/);
+  const words = identity.officialName.trim().split(/\s+/);
   const firstName = words.shift() || identity.officialName;
   const remainingName = words.join(" ");
   document.querySelectorAll("[data-brand-name]").forEach(element => { element.textContent = identity.officialName; });
@@ -21,7 +21,7 @@ function applyCentralData() {
   document.querySelectorAll("[data-brand-label]").forEach(element => { element.textContent = brandLabel; });
   document.querySelectorAll("[data-professional-label]").forEach(element => { element.textContent = identity.professionalLabel; });
   document.querySelectorAll("[data-brand-monogram]").forEach(element => {
-    element.textContent = identity.officialName.trim().split(/\\s+/).map(part => part[0]).join("").slice(0, 2).toLowerCase();
+    element.textContent = identity.officialName.trim().split(/\s+/).map(part => part[0]).join("").slice(0, 2).toLowerCase();
   });
 
   const mapsLink = document.querySelector("[data-location-link]");
@@ -32,13 +32,13 @@ function applyCentralData() {
   if (channels) {
     const entries = [];
     if (siteData.contact.whatsapp) {
-      const number = siteData.contact.whatsapp.replace(/\\D/g, "");
+      const number = siteData.contact.whatsapp.replace(/\D/g, "");
       if (number) {
         const message = siteData.contact.whatsappMessage ? "?text=" + encodeURIComponent(siteData.contact.whatsappMessage) : "";
         entries.push({ label: "WhatsApp", href: "https://wa.me/" + number + message });
       }
     }
-    if (siteData.contact.phone) entries.push({ label: "Telefone", href: "tel:" + siteData.contact.phone.replace(/[^+\\d]/g, "") });
+    if (siteData.contact.phone) entries.push({ label: "Telefone", href: "tel:" + siteData.contact.phone.replace(/[^+\d]/g, "") });
     if (siteData.contact.email) entries.push({ label: "E-mail", href: "mailto:" + siteData.contact.email });
     entries.forEach(entry => {
       const link = document.createElement("a");
