@@ -3,7 +3,7 @@
 .hero__image { object-fit: cover; object-position: center 55%; }
 .hero__shade { background: linear-gradient(90deg, rgba(15,15,15,.72) 0%, rgba(15,15,15,.34) 52%, rgba(15,15,15,.08) 100%), linear-gradient(0deg, rgba(15,15,15,.28), transparent 55%); }
 .hero__content { position: relative; z-index: 1; width: min(780px, 100%); padding-top: 2rem; }
-.hero__eyebrow { color: var(--color-sand); }
+.hero__eyebrow { color: #F8F6F2; }
 .hero h1 { margin: 0 0 1.8rem; font-size: clamp(5rem, 13vw, 12rem); line-height: .76; }
 .hero h1 em { color: var(--color-champagne); }
 .hero__description { max-width: 390px; margin: 2.4rem 0 0; color: rgba(255,255,255,.85); font-size: clamp(1rem, 1.5vw, 1.25rem); }
@@ -24,7 +24,7 @@
 .about__copy > p:not(.eyebrow) { max-width: 450px; color: var(--color-muted); }
 .services-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 4rem; }
 .service-item { display: grid; grid-template-columns: 64px 1fr auto; gap: 1.2rem; align-items: center; padding: 1.7rem 0; border-top: 1px solid var(--color-line); }
-.service-item__number { color: var(--color-champagne); font-family: var(--font-display); font-size: 1.6rem; }
+.service-item__number { color: var(--color-champagne-text); font-family: var(--font-display); font-size: 1.6rem; }
 .service-item h3 { margin: 0; font-family: var(--font-display); font-size: 1.55rem; }
 .service-item p { grid-column: 2 / 3; margin: -.5rem 0 0; color: var(--color-muted); font-size: .82rem; }
 .service-item button { grid-column: 3; grid-row: 1 / span 2; width: 42px; height: 42px; border: 1px solid var(--color-line); border-radius: 50%; background: transparent; cursor: pointer; }
@@ -47,6 +47,7 @@
 .contact__details { padding: 2rem 0; border-top: 1px solid var(--color-line); }
 .contact__pending { max-width: 390px; margin-bottom: 2rem; color: var(--color-muted); font-size: .9rem; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: 2.2rem var(--page-gutter); background: var(--color-ink); color: var(--color-paper); }
+.brand--footer .brand__monogram { color: var(--color-champagne); }
 .brand--footer .brand__name small { color: rgba(248,246,242,.65); }
 .site-footer__legal { margin: 0; color: rgba(248,246,242,.55); font-size: .68rem; }
 .site-footer__developer { color: rgba(248,246,242,.7); font-size: .68rem; }
