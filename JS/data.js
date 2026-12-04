@@ -3,12 +3,9 @@ const image = (id, width = 1400) => "https://images.unsplash.com/" + id + "?auto
 export const siteData = {
   identity: {
     officialName: "Hellen Martins",
-    displayName: "Hellen Martins",
     professionalLabel: "Arquitetura e Interiores",
-    brandLabel: "Hellen Martins — Arquitetura e Interiores"
   },
   seo: {
-    title: "Hellen Martins — Arquitetura e Interiores",
     description: "Hellen Martins — Arquitetura e Interiores. Conheça a identidade e a proposta institucional."
   },
   contact: {
