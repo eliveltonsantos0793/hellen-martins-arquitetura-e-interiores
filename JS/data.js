@@ -6,7 +6,7 @@ export const siteData = {
     professionalLabel: "Arquitetura e Interiores",
   },
   seo: {
-    description: "Hellen Martins — Arquitetura e Interiores. Conheça a identidade e a proposta institucional."
+    description: "Apresentação institucional, informações sobre atuação e canais de contato."
   },
   contact: {
     email: null,
